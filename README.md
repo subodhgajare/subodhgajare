@@ -10,7 +10,7 @@
 - **Languages:** PHP, JavaScript, SQL  
 - **Frameworks:** Laravel, Filament, Alpine.js  
 - **Databases:** MySQL (JSON columns, conditional queries)  
-- **Tools:** Git, Mailpit, UiPath Orchestrator, Task Scheduler  
+- **Tools:** Git, Mailpit, Docker, Task Scheduler  
 - **Other Skills:** Workflow automation, server setup, technical documentation  
 
 ---
@@ -21,13 +21,6 @@
 - Integrated APIs with banking systems for secure loan disbursement/repayment.  
 - Automated repetitive tasks with Mailpit, Google Chat, and Windows Scheduler.  
 - Collaborative experience with security and server teams in enterprise setups.  
-
----
-
-## 🌱 Current Focus
-- Preparing for technical interviews with scenario-based answers.  
-- Refining self-introduction pitch and collaborative project narratives.  
-- Exploring advanced Laravel features and workflow automation.  
 
 ---
 
