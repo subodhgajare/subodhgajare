@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Subodh  
 
 💻 **Backend & Full Stack Developer** specializing in **Laravel, Filament, and PHP**  
-⚡ Passionate about building scalable web applications, workflow automation, and dynamic dashboards.  
+⚡ Passionate about building scalable web applications and dynamic dashboards.  
 🚀 Experienced in **API integrations, SQL optimization, and cross-team collaboration**.  
 
 ---
